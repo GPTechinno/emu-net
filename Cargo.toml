@@ -1,0 +1,14 @@
+[package]
+name = "emu-net"
+version = "0.1.0"
+edition = "2024"
+description = "The network around an emulated chip: a router taking its Ethernet frames, with DHCP, DNS and NAT to the host's sockets"
+repository = "https://github.com/GPTechinno/emu-net"
+license = "MIT OR Apache-2.0"
+authors = ["Georges Palauqui <g.palauqui@gptechinno.com>"]
+readme = "README.md"
+keywords = ["emulator", "network", "nat", "dhcp", "smoltcp"]
+categories = ["emulators", "network-programming", "simulation"]
+
+[dependencies]
+smoltcp = { version = "0.14", default-features = false, features = ["std", "medium-ethernet", "proto-ipv4", "socket-tcp"] }
