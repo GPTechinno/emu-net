@@ -22,5 +22,4 @@ access point still puts it behind the chip; the Ethernet boards of
 
 ## License
 
-Licensed under either of Apache License, Version 2.0 (`LICENSE-APACHE`) or MIT license
-(`LICENSE-MIT`) at your option.
+MIT (`LICENSE`), as rax, which the emulators using it build on.
